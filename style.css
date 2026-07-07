@@ -1,0 +1,19 @@
+/* CSS FIXED VERSION */
+
+.folder-card{
+    position:relative;
+    z-index:10;
+    cursor:pointer;
+}
+
+.folder-card:hover{
+    transform:translateY(-8px) scale(1.08);
+}
+
+.letter-modal{
+    display:none;
+}
+
+.letter-modal.show{
+    display:flex;
+}
